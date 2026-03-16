@@ -1,0 +1,50 @@
+
+<div class="body" [ngClass]="diarys.theme">
+
+    <div class="add-filter">
+        <select  name="" id="" (input)="isSort=!isSort">
+            <option value="">Sort by</option>
+            <option value="old">Old</option>
+            <option value="date">Date</option>
+        </select>
+       <div> <button routerLink="add">+</button></div>
+    </div>
+
+    <div class="get-date" [ngStyle]="{'display':isSort?'none':'block'}">
+        <button (click)="isSort=true" class="cancel-btn" style="position: absolute; top: 0px; left: 0px;">X</button>
+        <input type="date" 
+        (input)="date=$event.target.value" name="" id="">
+        <button (click)="handleDateFilter()" >{{isFilter?"Remove":"Apply"}}</button>
+    </div>
+
+    <ng-container 
+    [ngTemplateOutlet]="isDiary===true ? emty : diary" >
+    </ng-container>
+
+
+  <ng-template #emty>
+      <p >There is nothing to Show... </p>
+  </ng-template>
+
+    <ng-template #diary >
+    <div class="diarycontainer">
+        @for (diary of diarys.DIARIES; track $index) {
+
+            <div class="diary" [routerLink]="['view',diary.id]">
+                <div class="">
+                    <div class="date">{{`${diary.date}`}}</div>
+                    <div class="mood">{{diary.mood}}</div>
+                </div>
+
+                <div class="text">
+                    {{diary.text}}
+                </div>
+
+            </div>
+
+        }
+    </div>
+
+    </ng-template>
+
+</div>

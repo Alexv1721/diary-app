@@ -1,0 +1,15 @@
+<div class="header" [ngStyle]="{'background-image': 'url(' + backGroundImage + ')'}">
+
+    <h1>Diary App</h1>
+<div class="searchcontainer">
+    <img [ngStyle]="{'display':isSearchvalue?'none':'inline'}"  class="searchicon"  [src]="'assets/icons/search.png'" alt="Search"> 
+    
+    <input 
+        (input)="handleSearch($event.target.value)"
+        class="searchbar" placeholder="     Search Diary..."
+        type="text" name="searchbar" id=""
+    >
+
+</div>
+    <button class="theme" (click)="handleTheme()">Light</button>
+</div>

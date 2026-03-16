@@ -1,0 +1,16 @@
+<div class="view-diary">
+    <div class="view-mood">
+        <div class="view-date">{{diaryDetails.date}}</div>
+      <h3 class="view-mood">Mood: {{diaryDetails.mood}}</h3>
+        <button class="cancel-btn" routerLink="/">X</button>
+    </div>
+
+<!-- <div class="confirm-delete">
+   This diary entry will be permanently removed and cannot be recovered. Please confirm if you wish to proceed.
+</div> -->
+
+    <h4 class="view-text">
+{{diaryDetails.text}}
+    </h4>
+    <button class="del-btn" (click)="diary.delDiary(diaryDetails.id)">Delete</button>
+</div>

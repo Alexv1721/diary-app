@@ -1,0 +1,15 @@
+<div class="add-diary-container">
+
+    <div class="add-date-mood">
+        <div class="date">{{getDate()}}</div>
+        <input class="add-mood" [value]="mood" placeholder="Describe Your Mood With Emojee..."  (input)="mood=$event.target.value"   type="text" name="" id="">
+        <button routerLink="/" class="cancel-btn">X</button>
+    </div>
+
+    <form class="add-diary-form" (submit)="onSubmit()" action="" [formGroup] = "form" >
+
+        <textarea  class="add-text"   formControlName="text"  name="" id="" placeholder="Write Your Day..."></textarea>
+        <button class="submit-btn" type="submit">Submit</button>
+    </form>
+
+</div>

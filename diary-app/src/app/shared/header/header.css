@@ -1,0 +1,116 @@
+/* Header container */
+.header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    height: 30vh;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    border-radius: 0 0 20px 20px;
+    box-shadow: inset 0 0 50px rgba(0,0,0,0.2);
+}
+
+/* Header title */
+.header h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+    margin: 0;
+}
+
+/* Search container */
+.searchcontainer {
+    display: flex;
+    align-items: center;
+    width: 70%;
+    max-width: 500px;
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 5px 10px;
+    border-radius: 25px;
+    backdrop-filter: blur(5px);
+    position: relative;
+}
+
+/* Search bar input */
+.searchcontainer .searchbar {
+    flex: 1;
+    padding: 8px 12px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    background-color: transparent;
+    color: #fff;
+    border-radius: 25px;
+}
+
+.searchcontainer .searchbar::placeholder {
+    color: rgba(255,255,255,0.7);
+}
+
+/* Search icon */
+.searchcontainer .searchicon {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+/* Theme toggle button */
+.header .theme {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 25px;
+    background-color: rgba(0, 121, 107, 0.8);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.header .theme:hover {
+    background-color: rgba(0, 77, 64, 0.9);
+    transform: scale(1.05);
+}
+
+
+@media (max-width: 768px) {
+    .header {
+        height: 35vh;
+        padding: 15px;
+    }
+
+    .header h1 {
+        font-size: 1.8rem;
+    }
+
+    .searchcontainer {
+        width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        height: 40vh;
+        gap: 10px;
+    }
+
+    .header h1 {
+        font-size: 1.5rem;
+    }
+
+    .searchcontainer .searchbar {
+        font-size: 0.9rem;
+    }
+
+    .header .theme {
+        padding: 6px 12px;
+        font-size: 0.9rem;
+    }
+}

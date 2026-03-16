@@ -1,0 +1,189 @@
+/* Container for all diaries */
+.diarycontainer {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Individual diary card */
+.diary {
+    background-color: #e0f7fa; /* soft light-blue */
+    padding: 20px;
+    margin: 0 auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    max-width: 800px;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.diary:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Diary header: date and mood */
+.diary .date {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #555;
+}
+
+.diary .mood {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ff6f61; /* accent color for mood */
+}
+
+/* Diary text */
+.diary .text {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Filter and Add button container */
+.add-filter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 15px 20px;
+    gap: 10px;
+}
+
+/* Sort dropdown */
+.add-filter select {
+    font-size: 1rem;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.add-filter select:focus {
+    border-color: #00796b;
+    box-shadow: 0 0 5px rgba(0, 121, 107, 0.3);
+}
+
+/* Add button */
+.add-filter div button {
+    padding: 10px 12px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    outline: none;
+    border: 1px solid #00796b;
+    background-color: #00796b;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.add-filter div button:hover {
+    background-color: #004d40;
+    transform: scale(1.1);
+}
+
+/* Date filter popup */
+.get-date {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fce4ec; /* light pink for pop-up */
+    padding: 30px 25px;
+    border-radius: 15px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 1000;
+}
+
+.get-date input[type="date"] {
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+    font-size: 1rem;
+    outline: none;
+}
+
+.get-date button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: #00796b;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.get-date button:hover {
+    background-color: #004d40;
+}
+
+.cancel-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #ff5252;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cancel-btn:hover {
+    background-color: #e53935;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .add-filter select {
+        width: 100%;
+    }
+
+    .add-filter div button {
+        width: 40px;
+        height: 40px;
+    }
+
+    .diary {
+        padding: 15px;
+    }
+
+    .get-date {
+        width: 90%;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .diarycontainer {
+        padding: 10px;
+    }
+
+    .diary {
+        padding: 12px;
+    }
+
+    .diary .text {
+        font-size: 0.95rem;
+    }
+
+    .get-date button {
+        width: 100%;
+    }
+}

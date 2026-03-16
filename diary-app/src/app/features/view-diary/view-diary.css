@@ -1,0 +1,51 @@
+.view-diary{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    background-color: rgb(195, 217, 237);
+    height: auto;
+    min-height: 60vh;
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+.view-mood{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 10px;
+}
+
+.view-text{
+    margin-left: 1%;
+    word-break: break-all;
+    line-height: 25px;
+      
+}
+
+.del-btn{
+    width: 60px;
+    position: absolute;
+    left: 65vb;
+    top: 88%;
+    background-color: red;
+    border: none;
+    border-radius: 5px;
+    color: whitesmoke;
+    padding: 6px;
+    cursor: pointer;
+    
+}
+
+/* .confirm-delete{
+
+    margin-top: 60px;
+    background-color: rgba(241, 88, 88,0.88);
+    padding: 7%;
+    position: fixed;
+    width: 70%;
+    font-size: 20px;
+    text-align: center;
+    align-self: center;
+
+} */
